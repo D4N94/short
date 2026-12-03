@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Le Chat des Potes</title>
+  <meta property="og:title" content="Le Chat des Potes" />
+  <meta property="og:description" content="Viens papoter avec nous !" />
+  <meta name="theme-color" content="#5865f2" />
+  <style>
+    :root {
+      --bg: #1e1f22; --panel: #2b2d31; --panel2: #313338; --text: #dbdee1;
+      --muted: #949ba4; --accent: #5865f2; --danger: #f23f42;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body { background: var(--bg); color: var(--text); font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    button { font: inherit; cursor: pointer; }
+
+    #login { height: 100%; display: grid; place-items: center; padding: 16px; }
+    .card { background: var(--panel); padding: 28px; border-radius: 12px; width: 100%; max-width: 360px; box-shadow: 0 8px 30px #0006; }
+    .card h1 { margin: 0 0 4px; font-size: 22px; }
+    .card p { margin: 0 0 20px; color: var(--muted); }
+    .card label { display: block; font-size: 12px; font-weight: 700; text-transform: uppercase; color: var(--muted); margin: 12px 0 6px; }
+    .card input { width: 100%; padding: 10px 12px; border-radius: 6px; border: none; background: var(--bg); color: var(--text); font: inherit; outline: none; }
+    .card input:focus { box-shadow: 0 0 0 2px var(--accent); }
+    .card button { width: 100%; margin-top: 20px; padding: 11px; border: none; border-radius: 6px; background: var(--accent); color: white; font-weight: 600; }
+    .err { color: var(--danger); min-height: 20px; margin-top: 10px; font-size: 14px; }
+
+    #app { display: none; height: 100%; grid-template-columns: 1fr 220px; }
+    #app.on { display: grid; }
+    main { display: flex; flex-direction: column; min-width: 0; background: var(--panel2); }
+    header { padding: 12px 16px; border-bottom: 1px solid #0003; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+    header .dot { width: 8px; height: 8px; border-radius: 50%; background: #23a55a; }
+    header .dot.off { background: var(--danger); }
+    header .count { margin-left: auto; color: var(--muted); font-weight: 400; font-size: 13px; }
+    #toggleUsers { display: none; background: none; border: none; color: var(--muted); }
+
+    #messages { flex: 1; overflow-y: auto; padding: 16px; }
+    .msg { padding: 2px 0; word-wrap: break-word; }
+    .msg.first { margin-top: 14px; }
+    .msg .who { font-weight: 600; margin-right: 8px; }
+    .msg .time { color: var(--muted); font-size: 12px; }
+    .msg .text { white-space: pre-wrap; }
+    .msg .text a { color: #00a8fc; }
+    .msg.me .text { }
+    .sys { color: var(--muted); font-size: 13px; font-style: italic; margin: 10px 0; text-align: center; }
+
+    #typing { height: 20px; padding: 0 16px; color: var(--muted); font-size: 13px; }
+    form#send { padding: 0 16px 16px; display: flex; gap: 8px; }
+    #input { flex: 1; padding: 12px 14px; border-radius: 8px; border: none; background: #383a40; color: var(--text); font: inherit; outline: none; resize: none; max-height: 140px; }
+    #send button { border: none; border-radius: 8px; background: var(--accent); color: white; padding: 0 18px; font-weight: 600; }
+
+    aside { background: var(--panel); padding: 16px 12px; overflow-y: auto; }
+    aside h3 { margin: 0 0 10px; font-size: 12px; text-transform: uppercase; color: var(--muted); }
+    .user { display: flex; align-items: center; gap: 10px; padding: 6px; border-radius: 6px; }
+    .avatar { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; color: #111; font-weight: 700; flex-shrink: 0; }
+
+    @media (max-width: 700px) {
+      #app { grid-template-columns: 1fr; }
+      aside { display: none; position: fixed; right: 0; top: 49px; bottom: 0; width: 220px; box-shadow: -4px 0 20px #0008; }
+      aside.show { display: block; }
+      #toggleUsers { display: inline; }
+    }
+  </style>
+</head>
+<body>
+  <div id="login">
+    <form class="card" id="loginForm">
+      <h1>💬 Le Chat des Potes</h1>
+      <p>Choisis un pseudo pour entrer.</p>
+      <label for="name">Pseudo</label>
+      <input id="name" maxlength="24" autocomplete="off" required autofocus />
+      <div id="pwWrap" style="display:none">
+        <label for="pw">Mot de passe</label>
+        <input id="pw" type="password" />
+      </div>
+      <button type="submit">Entrer</button>
+      <div class="err" id="loginErr"></div>
+    </form>
+  </div>
+
+  <div id="app">
+    <main>
+      <header>
+        <span class="dot" id="status"></span> # général
+        <span class="count" id="count"></span>
+        <button id="toggleUsers" title="Membres">👥</button>
+      </header>
+      <div id="messages"></div>
+      <div id="typing"></div>
+      <form id="send">
+        <textarea id="input" rows="1" placeholder="Envoyer un message…" maxlength="2000"></textarea>
+        <button type="submit">Envoyer</button>
+      </form>
+    </main>
+    <aside id="users"><h3>En ligne</h3><div id="userList"></div></aside>
+  </div>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+  let ws, me = null, needsPassword = false, lastAuthor = null, lastTs = 0;
+  const typingUsers = new Map();
+
+  function connect() {
+    const proto = location.protocol === "https:" ? "wss" : "ws";
+    ws = new WebSocket(`${proto}://${location.host}`);
+    ws.onopen = () => $("status").classList.remove("off");
+    ws.onclose = () => {
+      $("status").classList.add("off");
+      setTimeout(() => { connect(); }, 2000);
+    };
+    ws.onmessage = (e) => handle(JSON.parse(e.data));
+  }
+
+  function handle(m) {
+    switch (m.type) {
+      case "hello":
+        needsPassword = m.needsPassword;
+        $("pwWrap").style.display = needsPassword ? "block" : "none";
+        // Reconnexion automatique si on était déjà dans le chat
+        if (me) join(me, sessionStorage.getItem("pw") || "");
+        break;
+      case "error":
+        if (!me || !$("app").classList.contains("on")) $("loginErr").textContent = m.text;
+        else addSystem("⚠️ " + m.text);
+        break;
+      case "welcome":
+        me = m.name;
+        localStorage.setItem("name", me);
+        $("login").style.display = "none";
+        $("app").classList.add("on");
+        $("messages").innerHTML = ""; lastAuthor = null;
+        m.history.forEach(render);
+        scrollDown(true);
+        $("input").focus();
+        break;
+      case "chat":
+      case "system":
+        render(m);
+        scrollDown();
+        if (m.type === "chat" && m.name !== me && document.hidden) notify(m);
+        break;
+      case "users":
+        $("userList").innerHTML = "";
+        m.users.forEach((u) => {
+          const el = document.createElement("div");
+          el.className = "user";
+          el.innerHTML = `<div class="avatar" style="background:${u.color}"></div><span></span>`;
+          el.querySelector(".avatar").textContent = u.name[0].toUpperCase();
+          el.querySelector("span").textContent = u.name + (u.name === me ? " (toi)" : "");
+          $("userList").appendChild(el);
+        });
+        $("count").textContent = `${m.users.length} en ligne`;
+        break;
+      case "typing":
+        clearTimeout(typingUsers.get(m.name));
+        typingUsers.set(m.name, setTimeout(() => { typingUsers.delete(m.name); showTyping(); }, 3000));
+        showTyping();
+        break;
+    }
+  }
+
+  function showTyping() {
+    const names = [...typingUsers.keys()];
+    $("typing").textContent = names.length === 0 ? "" :
+      names.length === 1 ? `${names[0]} écrit…` : `${names.join(", ")} écrivent…`;
+  }
+
+  function linkify(text) {
+    const frag = document.createDocumentFragment();
+    const re = /(https?:\/\/[^\s]+)/g;
+    let last = 0, match;
+    while ((match = re.exec(text))) {
+      frag.append(text.slice(last, match.index));
+      const a = document.createElement("a");
+      a.href = match[0]; a.textContent = match[0]; a.target = "_blank"; a.rel = "noopener noreferrer";
+      frag.append(a);
+      last = match.index + match[0].length;
+    }
+    frag.append(text.slice(last));
+    return frag;
+  }
+
+  function render(m) {
+    if (m.type === "system") { addSystem(m.text); lastAuthor = null; return; }
+    const el = document.createElement("div");
+    el.className = "msg" + (m.name === me ? " me" : "");
+    const grouped = lastAuthor === m.name && m.ts - lastTs < 5 * 60 * 1000;
+    if (!grouped) {
+      el.classList.add("first");
+      const who = document.createElement("span");
+      who.className = "who"; who.style.color = m.color; who.textContent = m.name;
+      const time = document.createElement("span");
+      time.className = "time";
+      time.textContent = new Date(m.ts).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+      el.append(who, time, document.createElement("br"));
+    }
+    const text = document.createElement("span");
+    text.className = "text";
+    text.append(linkify(m.text));
+    el.append(text);
+    $("messages").appendChild(el);
+    lastAuthor = m.name; lastTs = m.ts;
+    typingUsers.delete(m.name); showTyping();
+  }
+
+  function addSystem(t) {
+    const el = document.createElement("div");
+    el.className = "sys"; el.textContent = t;
+    $("messages").appendChild(el);
+    scrollDown();
+  }
+
+  function scrollDown(force) {
+    const box = $("messages");
+    if (force || box.scrollHeight - box.scrollTop - box.clientHeight < 150) box.scrollTop = box.scrollHeight;
+  }
+
+  function notify(m) {
+    document.title = `💬 ${m.name} - Le Chat des Potes`;
+    if ("Notification" in window && Notification.permission === "granted") {
+      new Notification(m.name, { body: m.text.slice(0, 100) });
+    }
+  }
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) document.title = "Le Chat des Potes"; });
+
+  function join(name, password) {
+    ws.send(JSON.stringify({ type: "join", name, password }));
+  }
+
+  $("loginForm").onsubmit = (e) => {
+    e.preventDefault();
+    $("loginErr").textContent = "";
+    const pw = $("pw").value;
+    sessionStorage.setItem("pw", pw);
+    join($("name").value.trim(), pw);
+    if ("Notification" in window && Notification.permission === "default") Notification.requestPermission();
+  };
+
+  let lastTypingSent = 0;
+  $("input").addEventListener("input", () => {
+    const i = $("input");
+    i.style.height = "auto"; i.style.height = i.scrollHeight + "px";
+    if (Date.now() - lastTypingSent > 2000) { ws.send(JSON.stringify({ type: "typing" })); lastTypingSent = Date.now(); }
+  });
+  $("input").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); $("send").requestSubmit(); }
+  });
+  $("send").onsubmit = (e) => {
+    e.preventDefault();
+    const text = $("input").value.trim();
+    if (!text || ws.readyState !== 1) return;
+    ws.send(JSON.stringify({ type: "chat", text }));
+    $("input").value = ""; $("input").style.height = "auto";
+  };
+  $("toggleUsers").onclick = () => $("users").classList.toggle("show");
+
+  $("name").value = localStorage.getItem("name") || "";
+  connect();
+</script>
+</body>
+</html>
