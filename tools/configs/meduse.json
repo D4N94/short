@@ -1,0 +1,142 @@
+{
+ "slug": "meduse",
+ "header": "5 FAITS FOUS\nSUR LA MÉDUSE",
+ "mascot": "🪼",
+ "theme": {
+  "top": [
+   40,
+   30,
+   100
+  ],
+  "bottom": [
+   5,
+   5,
+   30
+  ],
+  "rays": true,
+  "ray_color": [
+   200,
+   170,
+   255
+  ],
+  "particles": "bubbles"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet animal est peut-être… immortel ! Et c'est même pas le plus fou ! Un : la méduse immortelle peut redevenir bébé ! Deux : les méduses n'ont pas de cerveau ! Trois : ni cœur, ni sang ! Quatre : elles sont faites à quatre-vingt-quinze pour cent d'eau ! Cinq : elles existaient déjà avant les dinosaures ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "IMMORTELLE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "♾️",
+   "color": [
+    200,
+    170,
+    255
+   ]
+  },
+  {
+   "num": 1,
+   "title": "RETOUR BÉBÉ",
+   "sub": "Elle peut rajeunir\net recommencer",
+   "emoji": "👶",
+   "color": [
+    255,
+    190,
+    220
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 2,
+   "title": "ZÉRO CERVEAU",
+   "sub": "Et pourtant\nelle chasse !",
+   "emoji": "🧠",
+   "color": [
+    255,
+    150,
+    180
+   ]
+  },
+  {
+   "num": 3,
+   "title": "NI CŒUR NI SANG",
+   "sub": "Rien de tout ça",
+   "emoji": "💔",
+   "color": [
+    255,
+    90,
+    110
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 4,
+   "title": "95 % D'EAU",
+   "sub": "Presque transparente",
+   "emoji": "💧",
+   "color": [
+    120,
+    210,
+    255
+   ]
+  },
+  {
+   "num": 5,
+   "title": "AVANT LES DINOS",
+   "sub": "Plus de 500 millions\nd'années",
+   "emoji": "🦕",
+   "color": [
+    120,
+    230,
+    140
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

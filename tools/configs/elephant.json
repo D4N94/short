@@ -1,0 +1,142 @@
+{
+ "slug": "elephant",
+ "header": "5 FAITS FOUS\nSUR L'ÉLÉPHANT",
+ "mascot": "🐘",
+ "theme": {
+  "top": [
+   210,
+   130,
+   60
+  ],
+  "bottom": [
+   70,
+   35,
+   15
+  ],
+  "rays": true,
+  "ray_color": [
+   255,
+   220,
+   150
+  ],
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet animal peut entendre… avec ses pieds ! Et c'est même pas le plus fou ! Un : sa trompe contient environ quarante mille muscles ! Deux : sa grossesse dure vingt-deux mois ! Trois : il se reconnaît dans un miroir ! Quatre : il ne peut pas sauter ! Cinq : il peut boire deux cents litres d'eau par jour ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "IL ENTEND\nAVEC SES PIEDS ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🦶",
+   "color": [
+    255,
+    210,
+    120
+   ]
+  },
+  {
+   "num": 1,
+   "title": "40 000 MUSCLES",
+   "sub": "Rien que dans\nsa trompe !",
+   "emoji": "💪",
+   "color": [
+    255,
+    150,
+    110
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 2,
+   "title": "22 MOIS",
+   "sub": "La grossesse la plus\nlongue des mammifères",
+   "emoji": "🤰",
+   "color": [
+    255,
+    140,
+    200
+   ]
+  },
+  {
+   "num": 3,
+   "title": "MIROIR",
+   "sub": "Il se reconnaît\ndedans !",
+   "emoji": "🪞",
+   "color": [
+    150,
+    220,
+    255
+   ]
+  },
+  {
+   "num": 4,
+   "title": "ZÉRO SAUT",
+   "sub": "L'éléphant ne peut\npas sauter",
+   "emoji": "🚫",
+   "color": [
+    255,
+    90,
+    90
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 5,
+   "title": "200 LITRES",
+   "sub": "D'eau bus\nen une journée",
+   "emoji": "💧",
+   "color": [
+    100,
+    190,
+    255
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

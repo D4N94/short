@@ -1,0 +1,142 @@
+{
+ "slug": "hippocampe",
+ "header": "5 FAITS FOUS\nSUR L'HIPPOCAMPE",
+ "mascot": "🐠",
+ "theme": {
+  "top": [
+   20,
+   90,
+   140
+  ],
+  "bottom": [
+   5,
+   15,
+   45
+  ],
+  "rays": true,
+  "ray_color": [
+   150,
+   220,
+   255
+  ],
+  "particles": "bubbles"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Chez cet animal… c'est le mâle qui accouche ! Et c'est même pas le plus fou ! Un : il peut avoir plus de mille bébés d'un coup ! Deux : ses yeux bougent chacun de leur côté ! Trois : il n'a pas d'estomac, alors il mange presque sans arrêt ! Quatre : c'est un poisson ! Cinq : le plus lent avance d'un mètre et demi par heure ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "LE MÂLE\nACCOUCHE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🫃",
+   "color": [
+    255,
+    170,
+    90
+   ]
+  },
+  {
+   "num": 1,
+   "title": "1 000 BÉBÉS",
+   "sub": "D'un seul coup !",
+   "emoji": "👶",
+   "color": [
+    255,
+    200,
+    150
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 2,
+   "title": "YEUX LIBRES",
+   "sub": "Chaque œil regarde\nde son côté",
+   "emoji": "👀",
+   "color": [
+    150,
+    220,
+    255
+   ]
+  },
+  {
+   "num": 3,
+   "title": "ZÉRO ESTOMAC",
+   "sub": "Il mange presque\nsans arrêt",
+   "emoji": "🍽️",
+   "color": [
+    255,
+    120,
+    110
+   ]
+  },
+  {
+   "num": 4,
+   "title": "C'EST UN POISSON",
+   "sub": "Même s'il n'en\na pas l'air !",
+   "emoji": "🐟",
+   "color": [
+    120,
+    200,
+    255
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 5,
+   "title": "1,5 M PAR HEURE",
+   "sub": "Un des poissons\nles plus lents",
+   "emoji": "🐌",
+   "color": [
+    190,
+    130,
+    255
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

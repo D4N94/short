@@ -1,0 +1,137 @@
+{
+ "slug": "tardigrade",
+ "header": "5 FAITS FOUS\nSUR LE TARDIGRADE",
+ "mascot": "🐻",
+ "theme": {
+  "top": [
+   35,
+   25,
+   80
+  ],
+  "bottom": [
+   5,
+   5,
+   20
+  ],
+  "rays": false,
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet animal a survécu dans l'espace… sans combinaison ! Et c'est même pas le plus fou ! Un : il résiste à moins deux cent soixante-douze degrés ! Deux : congelé pendant trente ans, il s'est réveillé ! Trois : il encaisse des centaines de fois la dose de radiations qui tuerait un humain ! Quatre : il mesure moins d'un millimètre ! Cinq : son surnom, c'est l'ourson d'eau ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "SURVIT\nDANS L'ESPACE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🚀",
+   "color": [
+    120,
+    200,
+    255
+   ]
+  },
+  {
+   "num": 1,
+   "title": "-272 °C",
+   "sub": "Presque le zéro\nabsolu !",
+   "emoji": "❄️",
+   "color": [
+    150,
+    230,
+    255
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 2,
+   "title": "30 ANS CONGELÉ",
+   "sub": "…et il s'est\nréveillé !",
+   "emoji": "🧊",
+   "color": [
+    120,
+    220,
+    200
+   ]
+  },
+  {
+   "num": 3,
+   "title": "RADIATIONS",
+   "sub": "Des centaines de fois\nla dose mortelle humaine",
+   "emoji": "☢️",
+   "color": [
+    255,
+    220,
+    60
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 4,
+   "title": "MOINS D'1 MM",
+   "sub": "Il faut un microscope\npour le voir",
+   "emoji": "🔬",
+   "color": [
+    200,
+    130,
+    255
+   ]
+  },
+  {
+   "num": 5,
+   "title": "OURSON D'EAU",
+   "sub": "C'est son\nsurnom !",
+   "emoji": "🐻",
+   "color": [
+    255,
+    170,
+    110
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

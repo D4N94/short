@@ -1,0 +1,137 @@
+{
+ "slug": "chouette",
+ "header": "5 FAITS FOUS\nSUR LA CHOUETTE",
+ "mascot": "🦉",
+ "theme": {
+  "top": [
+   30,
+   40,
+   80
+  ],
+  "bottom": [
+   5,
+   8,
+   20
+  ],
+  "rays": false,
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet oiseau peut tourner la tête… à deux cent soixante-dix degrés ! Et c'est même pas le plus fou ! Un : ses yeux ne peuvent pas bouger ! Deux : elle vole presque sans aucun bruit ! Trois : elle recrache les os et les poils de ses proies ! Quatre : chez certaines, une oreille est plus haute que l'autre ! Cinq : une chouette effraie peut manger plus de mille rongeurs par an ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "TÊTE À 270° ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🔄",
+   "color": [
+    255,
+    210,
+    100
+   ]
+  },
+  {
+   "num": 1,
+   "title": "YEUX FIXES",
+   "sub": "Ils ne bougent pas\ndans leurs orbites",
+   "emoji": "👁️",
+   "color": [
+    150,
+    220,
+    255
+   ]
+  },
+  {
+   "num": 2,
+   "title": "VOL SILENCIEUX",
+   "sub": "Ses proies ne\nl'entendent pas venir",
+   "emoji": "🤫",
+   "color": [
+    200,
+    160,
+    255
+   ]
+  },
+  {
+   "num": 3,
+   "title": "PELOTES",
+   "sub": "Elle recrache os\net poils",
+   "emoji": "🦴",
+   "color": [
+    240,
+    230,
+    210
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 4,
+   "title": "OREILLES DÉCALÉES",
+   "sub": "Pour repérer le moindre\nbruit en 3D",
+   "emoji": "👂",
+   "color": [
+    255,
+    170,
+    130
+   ]
+  },
+  {
+   "num": 5,
+   "title": "1 000 RONGEURS",
+   "sub": "Mangés en\nune seule année",
+   "emoji": "🐭",
+   "color": [
+    180,
+    220,
+    120
+   ],
+   "fx": "grow"
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

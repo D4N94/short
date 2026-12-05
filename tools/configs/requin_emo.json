@@ -1,0 +1,142 @@
+{
+ "slug": "requin_emo",
+ "header": "5 FAITS FOUS\nSUR LE REQUIN",
+ "mascot": "🦈",
+ "theme": {
+  "top": [
+   20,
+   70,
+   130
+  ],
+  "bottom": [
+   5,
+   15,
+   40
+  ],
+  "rays": true,
+  "ray_color": [
+   150,
+   210,
+   255
+  ],
+  "particles": "bubbles"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Ce requin peut vivre… quatre cents ans ! Et c'est même pas le plus fou ! Un : les requins existent depuis plus longtemps que les arbres ! Deux : ils n'ont pas un seul os ! Trois : leurs dents repoussent toute leur vie, des milliers ! Quatre : ils sentent l'électricité de ton cœur ! Cinq : le requin du Groenland grandit d'un centimètre par an ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "scenes": [
+  {
+   "title": "400 ANS ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🦈",
+   "color": [
+    80,
+    200,
+    255
+   ]
+  },
+  {
+   "num": 1,
+   "title": "AVANT LES ARBRES",
+   "sub": "Plus de 400 millions\nd'années !",
+   "emoji": "🌳",
+   "color": [
+    90,
+    220,
+    120
+   ]
+  },
+  {
+   "num": 2,
+   "title": "ZÉRO OS",
+   "sub": "Leur squelette est\nen cartilage",
+   "emoji": "🦴",
+   "color": [
+    255,
+    120,
+    100
+   ]
+  },
+  {
+   "num": 3,
+   "title": "DENTS INFINIES",
+   "sub": "Elles repoussent\ntoute sa vie",
+   "emoji": "🦷",
+   "color": [
+    240,
+    240,
+    255
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 4,
+   "title": "SENS ÉLECTRIQUE",
+   "sub": "Il sent battre\nton cœur",
+   "emoji": "⚡",
+   "color": [
+    255,
+    220,
+    60
+   ]
+  },
+  {
+   "num": 5,
+   "title": "1 CM PAR AN",
+   "sub": "Le requin du Groenland\ngrandit au ralenti",
+   "emoji": "🐌",
+   "color": [
+    190,
+    120,
+    255
+   ],
+   "fx": "grow"
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ],
+ "gaps": [
+  0.5,
+  0.7,
+  0.7,
+  0.7,
+  0.7,
+  0.5
+ ]
+}

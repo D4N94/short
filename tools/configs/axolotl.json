@@ -1,0 +1,142 @@
+{
+ "slug": "axolotl",
+ "header": "5 FAITS FOUS\nSUR L'AXOLOTL",
+ "mascot": "🦎",
+ "theme": {
+  "top": [
+   70,
+   60,
+   120
+  ],
+  "bottom": [
+   15,
+   10,
+   40
+  ],
+  "rays": true,
+  "ray_color": [
+   255,
+   190,
+   230
+  ],
+  "particles": "bubbles"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet animal peut faire repousser… des morceaux de son cerveau ! Et c'est même pas le plus fou ! Un : si il perd une patte, elle repousse, sans cicatrice ! Deux : il peut même réparer son cœur ! Trois : il reste un bébé toute sa vie ! Quatre : il respire de trois façons : branchies, poumons et peau ! Cinq : dans la nature, il ne vit que dans quelques lacs près de Mexico ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "SON CERVEAU\nREPOUSSE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🧠",
+   "color": [
+    255,
+    140,
+    200
+   ]
+  },
+  {
+   "num": 1,
+   "title": "PATTES MAGIQUES",
+   "sub": "Elles repoussent\nsans cicatrice",
+   "emoji": "🦵",
+   "color": [
+    120,
+    230,
+    140
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 2,
+   "title": "CŒUR RÉPARÉ",
+   "sub": "Il peut régénérer\nson cœur",
+   "emoji": "❤️",
+   "color": [
+    255,
+    90,
+    110
+   ]
+  },
+  {
+   "num": 3,
+   "title": "BÉBÉ À VIE",
+   "sub": "Il garde son look\nde bébé pour toujours",
+   "emoji": "👶",
+   "color": [
+    255,
+    210,
+    120
+   ]
+  },
+  {
+   "num": 4,
+   "title": "3 FAÇONS\nDE RESPIRER",
+   "sub": "Branchies, poumons\net peau",
+   "emoji": "🫁",
+   "color": [
+    120,
+    200,
+    255
+   ]
+  },
+  {
+   "num": 5,
+   "title": "PRESQUE DISPARU",
+   "sub": "Il ne vit que dans quelques\nlacs près de Mexico",
+   "emoji": "📍",
+   "color": [
+    200,
+    130,
+    255
+   ],
+   "fx": "shake"
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

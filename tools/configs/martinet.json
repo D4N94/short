@@ -1,0 +1,142 @@
+{
+ "slug": "martinet",
+ "header": "5 FAITS FOUS\nSUR LE MARTINET",
+ "mascot": "🐦",
+ "theme": {
+  "top": [
+   70,
+   140,
+   215
+  ],
+  "bottom": [
+   20,
+   30,
+   85
+  ],
+  "rays": true,
+  "ray_color": [
+   255,
+   230,
+   180
+  ],
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet oiseau peut rester dix mois en l'air… sans jamais se poser ! Et c'est même pas le plus fou ! Un : il mange et il boit en plein vol ! Deux : la nuit, il monte à trois mille mètres d'altitude ! Trois : son nom scientifique veut dire « sans pieds » ! Quatre : il peut dépasser cent kilomètres heure ! Cinq : dans sa vie, il vole l'équivalent de plusieurs allers-retours jusqu'à la Lune ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "10 MOIS\nSANS SE POSER ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🐦",
+   "color": [
+    255,
+    220,
+    90
+   ]
+  },
+  {
+   "num": 1,
+   "title": "REPAS EN VOL",
+   "sub": "Il mange et boit\nsans se poser",
+   "emoji": "🦟",
+   "color": [
+    120,
+    230,
+    140
+   ]
+  },
+  {
+   "num": 2,
+   "title": "3 000 M LA NUIT",
+   "sub": "Il monte très haut\npour la nuit",
+   "emoji": "🌙",
+   "color": [
+    170,
+    190,
+    255
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 3,
+   "title": "« SANS PIEDS »",
+   "sub": "C'est ce que veut dire\nson nom scientifique",
+   "emoji": "🦶",
+   "color": [
+    255,
+    150,
+    110
+   ]
+  },
+  {
+   "num": 4,
+   "title": "+100 KM/H",
+   "sub": "Un des oiseaux\nles plus rapides",
+   "emoji": "💨",
+   "color": [
+    120,
+    220,
+    255
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 5,
+   "title": "JUSQU'À LA LUNE",
+   "sub": "Plusieurs allers-retours\ndans sa vie !",
+   "emoji": "🌕",
+   "color": [
+    255,
+    215,
+    120
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

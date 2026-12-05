@@ -1,0 +1,143 @@
+{
+ "slug": "crevette",
+ "header": "5 FAITS FOUS\nSUR CETTE CREVETTE",
+ "mascot": "🦐",
+ "theme": {
+  "top": [
+   15,
+   95,
+   125
+  ],
+  "bottom": [
+   5,
+   20,
+   45
+  ],
+  "rays": true,
+  "ray_color": [
+   150,
+   230,
+   255
+  ],
+  "particles": "bubbles"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cette crevette peut casser du verre… avec un coup de poing ! Et c'est même pas le plus fou ! Un : son coup part à quatre-vingts kilomètres heure ! Deux : il crée des bulles presque aussi chaudes que le Soleil ! Trois : elle voit avec seize types de récepteurs de couleur, toi tu en as trois ! Quatre : elle assomme ses proies sans même les toucher ! Cinq : chacun de ses yeux voit en relief tout seul ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "CASSE DU VERRE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🦐",
+   "color": [
+    255,
+    120,
+    90
+   ]
+  },
+  {
+   "num": 1,
+   "title": "80 KM/H",
+   "sub": "Le coup de poing le plus\nrapide du monde animal",
+   "emoji": "👊",
+   "color": [
+    255,
+    200,
+    60
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 2,
+   "title": "BULLES BRÛLANTES",
+   "sub": "Presque aussi chaudes\nque le Soleil",
+   "emoji": "☀️",
+   "color": [
+    255,
+    150,
+    50
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 3,
+   "title": "16 RÉCEPTEURS",
+   "sub": "Toi, tu n'en as\nque 3 !",
+   "emoji": "🌈",
+   "color": [
+    120,
+    220,
+    255
+   ]
+  },
+  {
+   "num": 4,
+   "title": "ONDE DE CHOC",
+   "sub": "Elle assomme ses proies\nsans les toucher",
+   "emoji": "💥",
+   "color": [
+    255,
+    90,
+    120
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 5,
+   "title": "VISION 3D",
+   "sub": "Chaque œil voit\nen relief tout seul",
+   "emoji": "👀",
+   "color": [
+    190,
+    120,
+    255
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

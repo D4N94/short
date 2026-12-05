@@ -1,0 +1,142 @@
+{
+ "slug": "corbeau",
+ "header": "5 FAITS FOUS\nSUR LE CORBEAU",
+ "mascot": "🐦",
+ "theme": {
+  "top": [
+   70,
+   75,
+   95
+  ],
+  "bottom": [
+   15,
+   15,
+   25
+  ],
+  "rays": true,
+  "ray_color": [
+   220,
+   220,
+   240
+  ],
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet oiseau peut se souvenir… de ton visage pendant des années ! Et c'est même pas le plus fou ! Un : il fabrique ses propres outils ! Deux : il résout des énigmes en plusieurs étapes ! Trois : il peut imiter la voix humaine ! Quatre : ils se rassemblent autour d'un corbeau mort ! Cinq : s'il se sent observé, il fait semblant de cacher sa nourriture ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "IL RETIENT\nTON VISAGE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "👤",
+   "color": [
+    255,
+    210,
+    100
+   ]
+  },
+  {
+   "num": 1,
+   "title": "OUTILS",
+   "sub": "Il fabrique\nses propres outils",
+   "emoji": "🛠️",
+   "color": [
+    200,
+    200,
+    220
+   ]
+  },
+  {
+   "num": 2,
+   "title": "ÉNIGMES",
+   "sub": "Il résout des casse-têtes\nen plusieurs étapes",
+   "emoji": "🧩",
+   "color": [
+    120,
+    230,
+    140
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 3,
+   "title": "IL PARLE",
+   "sub": "Il imite la voix\nhumaine",
+   "emoji": "🗣️",
+   "color": [
+    255,
+    170,
+    120
+   ]
+  },
+  {
+   "num": 4,
+   "title": "FUNÉRAILLES",
+   "sub": "Ils se rassemblent autour\nd'un corbeau mort",
+   "emoji": "🖤",
+   "color": [
+    200,
+    160,
+    255
+   ]
+  },
+  {
+   "num": 5,
+   "title": "BLUFFEUR",
+   "sub": "Il fait semblant de cacher\nsa nourriture",
+   "emoji": "🙈",
+   "color": [
+    255,
+    200,
+    80
+   ],
+   "fx": "shake"
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

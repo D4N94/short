@@ -1,0 +1,142 @@
+{
+ "slug": "paresseux",
+ "header": "5 FAITS FOUS\nSUR LE PARESSEUX",
+ "mascot": "🦥",
+ "theme": {
+  "top": [
+   40,
+   110,
+   60
+  ],
+  "bottom": [
+   10,
+   35,
+   20
+  ],
+  "rays": true,
+  "ray_color": [
+   220,
+   255,
+   180
+  ],
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Cet animal peut retenir sa respiration… quarante minutes ! Et c'est même pas le plus fou ! Un : il ne descend de son arbre qu'une fois par semaine… pour faire caca ! Deux : des algues poussent dans ses poils, il devient vert ! Trois : il peut mettre un mois à digérer une feuille ! Quatre : il peut tourner la tête presque à l'envers ! Cinq : il nage trois fois plus vite qu'il ne marche ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "40 MINUTES\nSANS RESPIRER ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "🤿",
+   "color": [
+    120,
+    210,
+    255
+   ]
+  },
+  {
+   "num": 1,
+   "title": "CACA HEBDO",
+   "sub": "Il ne descend qu'une fois\npar semaine",
+   "emoji": "💩",
+   "color": [
+    200,
+    150,
+    100
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 2,
+   "title": "POILS VERTS",
+   "sub": "Des algues poussent\ndans sa fourrure",
+   "emoji": "🌿",
+   "color": [
+    120,
+    230,
+    140
+   ]
+  },
+  {
+   "num": 3,
+   "title": "UN MOIS",
+   "sub": "Pour digérer\nune seule feuille",
+   "emoji": "🍃",
+   "color": [
+    180,
+    230,
+    90
+   ],
+   "fx": "grow"
+  },
+  {
+   "num": 4,
+   "title": "TÊTE À 270°",
+   "sub": "Il regarde presque\nderrière lui",
+   "emoji": "🔄",
+   "color": [
+    255,
+    200,
+    80
+   ]
+  },
+  {
+   "num": 5,
+   "title": "MEILLEUR NAGEUR",
+   "sub": "3 fois plus rapide\nqu'à pied",
+   "emoji": "🏊",
+   "color": [
+    120,
+    200,
+    255
+   ]
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}

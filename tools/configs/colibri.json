@@ -1,0 +1,142 @@
+{
+ "slug": "colibri",
+ "header": "5 FAITS FOUS\nSUR LE COLIBRI",
+ "mascot": "🐦",
+ "theme": {
+  "top": [
+   40,
+   110,
+   60
+  ],
+  "bottom": [
+   10,
+   35,
+   20
+  ],
+  "rays": true,
+  "ray_color": [
+   220,
+   255,
+   180
+  ],
+  "particles": "dust"
+ },
+ "chords": [
+  [
+   164.8,
+   196,
+   246.9
+  ],
+  [
+   130.8,
+   164.8,
+   196
+  ],
+  [
+   146.8,
+   174.6,
+   220
+  ],
+  [
+   123.5,
+   155.6,
+   185
+  ]
+ ],
+ "voice_text": "[excited] Le cœur de cet oiseau bat plus de mille fois par minute ! Et c'est même pas le plus fou ! Un : il bat des ailes jusqu'à quatre-vingts fois par seconde ! Deux : il peut voler en marche arrière ! Trois : il boit jusqu'à son propre poids en nectar chaque jour ! Quatre : la nuit, son cœur ralentit à cinquante battements par minute ! Cinq : le plus petit pèse moins de deux grammes ! Tu le savais ? Dis-le en commentaire !",
+ "keys": [
+  "Un :",
+  "Deux",
+  "Trois",
+  "Quatre",
+  "Cinq",
+  "Tu le savais"
+ ],
+ "gaps": [
+  0.5,
+  0.6,
+  0.6,
+  0.6,
+  0.6,
+  0.5
+ ],
+ "scenes": [
+  {
+   "title": "1 000 BATTEMENTS\nPAR MINUTE ?!",
+   "sub": "…et c'est même pas\nle plus fou !",
+   "emoji": "❤️",
+   "color": [
+    255,
+    90,
+    120
+   ]
+  },
+  {
+   "num": 1,
+   "title": "80 PAR SECONDE",
+   "sub": "Battements d'ailes\njusqu'à 80 par seconde",
+   "emoji": "💨",
+   "color": [
+    120,
+    220,
+    255
+   ],
+   "fx": "shake"
+  },
+  {
+   "num": 2,
+   "title": "MARCHE ARRIÈRE",
+   "sub": "Il vole aussi\nà reculons !",
+   "emoji": "⏪",
+   "color": [
+    255,
+    200,
+    80
+   ]
+  },
+  {
+   "num": 3,
+   "title": "SON POIDS EN SUCRE",
+   "sub": "Jusqu'à son poids\nen nectar par jour",
+   "emoji": "🌺",
+   "color": [
+    255,
+    120,
+    180
+   ]
+  },
+  {
+   "num": 4,
+   "title": "MODE ÉCONOMIE",
+   "sub": "La nuit, son cœur\nralentit énormément",
+   "emoji": "😴",
+   "color": [
+    170,
+    170,
+    255
+   ]
+  },
+  {
+   "num": 5,
+   "title": "MOINS DE 2 G",
+   "sub": "Le plus petit oiseau\ndu monde",
+   "emoji": "⚖️",
+   "color": [
+    120,
+    230,
+    140
+   ],
+   "fx": "grow"
+  },
+  {
+   "title": "TU LE SAVAIS ?",
+   "sub": "Dis-le en commentaire !",
+   "emoji": "💬",
+   "color": [
+    255,
+    215,
+    70
+   ]
+  }
+ ]
+}
