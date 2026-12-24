@@ -165,9 +165,9 @@
         "shorts"
       ],
       "description": "🦆 L'ornithorynque pond des œufs… mais c'est un mammifère ! Et c'est même pas le plus fou !\n\n1️⃣ Son bec détecte les champs électriques pour chasser dans le noir\n2️⃣ Le mâle a des éperons venimeux — il peut tuer un chien\n3️⃣ Il brille en bleu-vert sous la lumière ultraviolette\n4️⃣ Il n'a pas d'estomac — les aliments vont directement dans l'intestin\n5️⃣ Il transpire du lait — il n'a pas de mamelles\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #ornithorynque #animaux #lesavaistu #nature",
-      "status": "programme",
-      "video_id": "xJF5EEydNpw",
-      "publish_at": "2026-12-18T17:00:00Z"
+      "status": "en_attente",
+      "video_id": "",
+      "publish_at": "2026-12-25T11:00:00Z"
     },
     {
       "slug": "dauphin",
@@ -182,9 +182,9 @@
         "shorts"
       ],
       "description": "🐬 Le dauphin donne un prénom à ses enfants… et c'est même pas le plus fou !\n\n1️⃣ Il dort avec un seul hémisphère du cerveau — l'autre reste éveillé\n2️⃣ Il se reconnaît dans un miroir, comme les humains\n3️⃣ Certains utilisent des éponges de mer comme outils de pêche\n4️⃣ Ils peuvent mourir de chagrin si leur compagnon meurt\n5️⃣ Son sonar détecte une balle de ping-pong à 100 mètres\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #dauphin #océan #animaux #lesavaistu",
-      "status": "programme",
-      "video_id": "b57akE1PL6I",
-      "publish_at": "2026-12-19T17:00:00Z"
+      "status": "en_attente",
+      "video_id": "",
+      "publish_at": "2026-12-25T14:00:00Z"
     },
     {
       "slug": "chauve_souris",
@@ -281,6 +281,23 @@
       "status": "programme",
       "publish_at": "2026-12-25T17:00:00Z",
       "video_id": "qUfSJGDaWAI"
+    },
+    {
+      "slug": "pieuvre",
+      "title": "Cet animal a 9 cerveaux 🐙 #Shorts",
+      "tags": [
+        "pieuvre",
+        "poulpe",
+        "océan",
+        "animaux",
+        "faits incroyables",
+        "le savais-tu",
+        "shorts"
+      ],
+      "description": "🐙 La pieuvre a trois cœurs et du sang bleu… et c'est même pas le plus fou !\n\n1️⃣ Elle a 9 cerveaux — un central et un dans chaque tentacule\n2️⃣ Elle peut changer de couleur en un dixième de seconde\n3️⃣ Son sang est bleu grâce au cuivre (pas le fer comme nous)\n4️⃣ Elle a 3 cœurs : 2 pompent vers les branchies, 1 vers le corps\n5️⃣ Elle peut se faufiler dans n'importe quel trou où son bec passe\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #pieuvre #océan #animaux #lesavaistu",
+      "status": "programme",
+      "publish_at": "2026-12-24T14:00:00Z",
+      "video_id": "SMfBw5FGLdQ"
     }
   ]
 }
