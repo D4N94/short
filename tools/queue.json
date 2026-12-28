@@ -1,7 +1,7 @@
 {
  "account": "148371",
  "heure_utc": "17:00:00Z",
- "derniere_date_programmee": "2026-12-31",
+ "derniere_date_programmee": "2027-01-07",
  "file": [
   {
    "slug": "paresseux",
@@ -567,6 +567,363 @@
    "status": "programme",
    "video_id": "Ds9tm8b30VY",
    "publish_at": "2026-12-31T17:00:00Z"
+  },
+  {
+   "slug": "lion",
+   "title": "🦁 Le lion dort 20h/jour — c'est la femelle qui chasse #Shorts",
+   "tags": [
+    "lion",
+    "félin",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦁 Le lion dort 20 heures par jour — et c'est la femelle qui fait toute la chasse !\n\n1️⃣ Son rugissement s'entend à 8 km à la ronde\n2️⃣ Plus sa crinière est sombre, plus il est dominant\n3️⃣ Les lionnes chassent en stratégie coordonnée\n4️⃣ Seul grand félin à vivre en groupe\n5️⃣ Un coup de patte peut briser une colonne vertébrale\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #lion #félin #animaux #lesavaistu",
+   "status": "programme",
+   "video_id": "BKn23NYZE2A",
+   "publish_at": "2027-01-01T11:00:00Z"
+  },
+  {
+   "slug": "guepard",
+   "title": "🐆 0 à 100 km/h en 3 secondes — plus rapide qu'une Ferrari #Shorts",
+   "tags": [
+    "guépard",
+    "félin",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐆 Le guépard passe de 0 à 100 km/h en 3 secondes — plus vite qu'une Ferrari !\n\n1️⃣ Sa foulée atteint 9 mètres à pleine vitesse\n2️⃣ Il ronronne — il ne rugit pas\n3️⃣ Ses griffes ne se rétractent jamais\n4️⃣ 30 minutes d'arrêt obligatoire après chaque chasse\n5️⃣ Il perd 50% de ses proies volées par d'autres\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #guépard #félin #animaux #lesavaistu",
+   "status": "programme",
+   "video_id": "Xomfzjly-u0",
+   "publish_at": "2027-01-01T14:00:00Z"
+  },
+  {
+   "slug": "gorille",
+   "title": "🦍 Il partage 98,3% de son ADN avec l'humain #Shorts",
+   "tags": [
+    "gorille",
+    "primate",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦍 Le gorille partage 98,3% de son ADN avec l'humain — on est presque cousins !\n\n1️⃣ Certains ont appris la langue des signes\n2️⃣ Chaque gorille a des empreintes de nez uniques\n3️⃣ Son battement de poitrine = communication, pas colère\n4️⃣ Il fabrique et utilise des outils\n5️⃣ Dos argenté à 13 ans = signe de maturité\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #gorille #primate #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-01T17:00:00Z"
+  },
+  {
+   "slug": "renard",
+   "title": "🦊 Il utilise le magnétisme terrestre pour chasser sous la neige #Shorts",
+   "tags": [
+    "renard",
+    "canidé",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦊 Le renard utilise le champ magnétique terrestre pour chasser sous la neige !\n\n1️⃣ Entend un mulot à 100m sous 1m de neige\n2️⃣ Sa gorge produit 40 sons différents\n3️⃣ Cache de la nourriture en centaines d'endroits\n4️⃣ Le renard arctique survit à −50°C\n5️⃣ Danse devant les oiseaux pour les hypnotiser\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #renard #canidé #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-02T11:00:00Z"
+  },
+  {
+   "slug": "ours_polaire",
+   "title": "🐻‍❄️ Sa fourrure est transparente — sa peau est noire #Shorts",
+   "tags": [
+    "ours polaire",
+    "arctique",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐻‍❄️ La fourrure de l'ours polaire est transparente — sa peau est noire pour absorber la chaleur !\n\n1️⃣ Nage 320 km sans s'arrêter en eau glacée\n2️⃣ Son odorat détecte une proie à 30 km\n3️⃣ Jeûne 8 mois sans perdre de muscle\n4️⃣ Les bébés naissent avec 500g — taille d'un hamster\n5️⃣ Quasi tous les ours polaires sont gauchers\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #oursPOlaire #arctique #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-02T14:00:00Z"
+  },
+  {
+   "slug": "panda",
+   "title": "🐼 C'est un carnivore qui a choisi le bambou #Shorts",
+   "tags": [
+    "panda",
+    "mammifère",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐼 Le panda est biologiquement un carnivore qui a choisi le bambou !\n\n1️⃣ Son 6e doigt est un os du poignet modifié\n2️⃣ Le bébé pèse 100g — 1/900e de sa mère\n3️⃣ 16 heures à manger par jour\n4️⃣ Estomac de carnivore malgré un régime végétal\n5️⃣ 40 crottes par jour à cause du bambou\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #panda #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-02T17:00:00Z"
+  },
+  {
+   "slug": "tortue",
+   "title": "🐢 Elle vit 200 ans et ne vieillit biologiquement presque pas #Shorts",
+   "tags": [
+    "tortue",
+    "reptile",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐢 La tortue des Galapagos peut vivre 200 ans et ne vieillit biologiquement presque pas !\n\n1️⃣ Elle respire par le derrière en hiver\n2️⃣ Sa carapace = 60 os fusionnés\n3️⃣ Elle peut jeûner un an entier\n4️⃣ Retrouve sa plage natale après 30 ans\n5️⃣ Ressent les vibrations par sa carapace\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #tortue #reptile #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-03T11:00:00Z"
+  },
+  {
+   "slug": "cameleon",
+   "title": "🦎 Il change de couleur pour communiquer — pas pour se cacher #Shorts",
+   "tags": [
+    "caméléon",
+    "reptile",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦎 Le caméléon ne change pas de couleur pour se camoufler — c'est pour communiquer !\n\n1️⃣ Ses yeux se déplacent indépendamment\n2️⃣ Sa langue frappe à 6 m/s — plus vite qu'une balle\n3️⃣ Change selon humeur, température, lumière\n4️⃣ Ses pieds-pinces ne marchent que sur des branches\n5️⃣ Certaines espèces vivent seulement 4 mois\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #caméléon #reptile #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-03T14:00:00Z"
+  },
+  {
+   "slug": "seiche",
+   "title": "🦑 Elle a 3 cœurs et rêve en changeant de couleur #Shorts",
+   "tags": [
+    "seiche",
+    "céphalopode",
+    "animaux",
+    "océan",
+    "faits incroyables",
+    "le savais-tu",
+    "shorts"
+   ],
+   "description": "🦑 La seiche a 3 cœurs, du sang bleu — et change de couleur en dormant pendant qu'elle rêve !\n\n1️⃣ Elle crée des illusions d'optique sur sa peau\n2️⃣ Camouflage en 200 millisecondes\n3️⃣ Son encre crée un leurre en forme de seiche\n4️⃣ Elle reconnaît les visages humains\n5️⃣ Vision à 360° sans angle mort\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #seiche #céphalopode #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-03T17:00:00Z"
+  },
+  {
+   "slug": "perroquet",
+   "title": "🦜 Le quotient intellectuel d'un enfant de 5 ans #Shorts",
+   "tags": [
+    "perroquet",
+    "oiseau",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦜 Le perroquet gris d'Afrique a le QI d'un enfant de 5 ans !\n\n1️⃣ Seul non-primate à comprendre le zéro\n2️⃣ Apprend 1000 mots en contexte\n3️⃣ Bec = 350 kg de pression\n4️⃣ Certains vivent 80 ans\n5️⃣ Peut mourir de chagrin\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #perroquet #oiseau #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-04T11:00:00Z"
+  },
+  {
+   "slug": "toucan",
+   "title": "🐦 Son bec est un radiateur naturel — creux et léger #Shorts",
+   "tags": [
+    "toucan",
+    "oiseau",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐦 Le bec du toucan est un radiateur naturel — il régule la température de tout son corps !\n\n1️⃣ 20 cm mais seulement 30g — entièrement creux\n2️⃣ Dort bec replié sur son dos\n3️⃣ Ne peut pas voler longtemps\n4️⃣ Mange fruits, lézards, œufs et oisillons\n5️⃣ Langue à barbules comme une plume\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #toucan #oiseau #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-04T14:00:00Z"
+  },
+  {
+   "slug": "albatros",
+   "title": "🕊️ Il vole 1 million de km dans sa vie sans s'arrêter #Shorts",
+   "tags": [
+    "albatros",
+    "oiseau",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🕊️ L'albatros peut voler 1 million de km dans sa vie — 25 tours de la Terre !\n\n1️⃣ Dort en volant — cerveau en demi-sommeil\n2️⃣ Plane 6h sans battre des ailes\n3️⃣ Couple pour la vie — se retrouvent après des mois\n4️⃣ Envergure de 3,5 mètres\n5️⃣ 5 premières années sans jamais atterrir\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #albatros #oiseau #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-04T17:00:00Z"
+  },
+  {
+   "slug": "phoque",
+   "title": "🦭 Il retient son souffle 90 minutes à 600m de fond #Shorts",
+   "tags": [
+    "phoque",
+    "mammifère",
+    "animaux",
+    "océan",
+    "faits incroyables",
+    "le savais-tu",
+    "shorts"
+   ],
+   "description": "🦭 Le phoque plonge à 600m et retient son souffle 90 minutes !\n\n1️⃣ Ralentit son cœur à 4 BPM pour plonger\n2️⃣ Vibrisses détectent les remous 20 min après\n3️⃣ Bébé triple de poids en 2 semaines\n4️⃣ Dort sous l'eau sans se réveiller\n5️⃣ Navigue dans le noir total sous la glace\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #phoque #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-05T11:00:00Z"
+  },
+  {
+   "slug": "loutre",
+   "title": "🦦 Elle se tient la main pour ne pas dériver en dormant #Shorts",
+   "tags": [
+    "loutre",
+    "mammifère",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦦 La loutre dort dans les algues pour ne pas dériver pendant son sommeil !\n\n1️⃣ Utilise des cailloux pour casser les coquillages\n2️⃣ 1 million de poils par cm² — fourrure la plus dense\n3️⃣ Mange 25% de son poids par jour\n4️⃣ Les loutres se tiennent la main pour dormir\n5️⃣ Imperméabilise ses petits avec ses huiles\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #loutre #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-05T14:00:00Z"
+  },
+  {
+   "slug": "morse",
+   "title": "🦭 Il gonfle son cou comme un ballon pour dormir debout #Shorts",
+   "tags": [
+    "morse",
+    "mammifère",
+    "animaux",
+    "arctique",
+    "faits incroyables",
+    "le savais-tu",
+    "shorts"
+   ],
+   "description": "🦭 Le morse peut gonfler son cou comme un ballon pour dormir debout dans l'eau !\n\n1️⃣ Défenses de 90 cm pour sortir de l'eau\n2️⃣ Détecte les mollusques à 60m de fond\n3️⃣ Graisse de 10 cm = résiste à −40°C\n4️⃣ Peut dormir 20 heures d'affilée\n5️⃣ Imite les sons des baleines\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #morse #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-05T17:00:00Z"
+  },
+  {
+   "slug": "pangolin",
+   "title": "🐾 Seul mammifère recouvert d'écailles — comme un artichaut #Shorts",
+   "tags": [
+    "pangolin",
+    "mammifère",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐾 Le pangolin est le seul mammifère recouvert d'écailles — comme un artichaut en kératine !\n\n1️⃣ Ses écailles résistent aux dents d'un lion\n2️⃣ Boule parfaite qu'aucun prédateur ne peut ouvrir\n3️⃣ Langue de 40 cm — 70g de fourmis d'un coup\n4️⃣ Pas de dents — broie avec des pierres\n5️⃣ Animal le plus braconné au monde\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #pangolin #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-06T11:00:00Z"
+  },
+  {
+   "slug": "herisson",
+   "title": "🦔 Immunisé contre la plupart des venins — même les vipères #Shorts",
+   "tags": [
+    "hérisson",
+    "mammifère",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦔 Le hérisson est immunisé contre la plupart des venins — même les vipères !\n\n1️⃣ Se frotte avec des substances toxiques pour se défendre\n2️⃣ Hiberne 6 mois, cœur à 2 BPM\n3️⃣ Épines sous la peau à la naissance\n4️⃣ Odorat 2000× supérieur au nôtre\n5️⃣ Parcourt 3 km par nuit\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #hérisson #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-06T14:00:00Z"
+  },
+  {
+   "slug": "tatou",
+   "title": "🛡️ Il traverse les rivières en marchant sur le fond 6 min #Shorts",
+   "tags": [
+    "tatou",
+    "mammifère",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🛡️ Le tatou traverse les rivières en marchant sur le fond — 6 minutes d'apnée !\n\n1️⃣ Carapace en os, pas en kératine\n2️⃣ Seul animal non-humain porteur de la lèpre\n3️⃣ La femelle retarde sa grossesse de 3 ans\n4️⃣ Une espèce se roule en boule parfaite\n5️⃣ Détecte les insectes à 20 cm sous terre\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #tatou #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-06T17:00:00Z"
+  },
+  {
+   "slug": "jaguar",
+   "title": "🐆 La morsure la plus puissante de tous les félins #Shorts",
+   "tags": [
+    "jaguar",
+    "félin",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🐆 Le jaguar a la morsure la plus puissante de tous les félins — il perce les crânes !\n\n1️⃣ Chasse sous l'eau — attrape les caimans\n2️⃣ Morsure 2× plus forte que le lion\n3️⃣ Tue à la tête, pas à la gorge\n4️⃣ Taches dans les taches — camouflage ultime\n5️⃣ Nage des kilomètres en Amazonie\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #jaguar #félin #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-07T11:00:00Z"
+  },
+  {
+   "slug": "fennec",
+   "title": "🦊 Il entend un insecte sous 1m de sable grâce à ses oreilles #Shorts",
+   "tags": [
+    "fennec",
+    "renard",
+    "animaux",
+    "désert",
+    "faits incroyables",
+    "le savais-tu",
+    "shorts"
+   ],
+   "description": "🦊 Le fennec entend un insecte sous 1m de sable grâce à ses oreilles géantes !\n\n1️⃣ Oreilles = radiateurs naturels dans le désert\n2️⃣ Ne boit jamais d'eau — 100% hydraté par la nourriture\n3️⃣ Pieds couverts de fourrure pour le sable à 60°C\n4️⃣ Saute 3× sa taille — 70 cm en hauteur\n5️⃣ Entend les prédateurs à 1,5 km\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #fennec #désert #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-07T14:00:00Z"
+  },
+  {
+   "slug": "lama",
+   "title": "🦙 Il crache à 4 mètres de précision et vise les yeux #Shorts",
+   "tags": [
+    "lama",
+    "mammifère",
+    "animaux",
+    "faits incroyables",
+    "le savais-tu",
+    "nature",
+    "shorts"
+   ],
+   "description": "🦙 Le lama crache à 4 mètres de précision — et vise les yeux !\n\n1️⃣ Remont son contenu gastrique pour cracher\n2️⃣ Utilisé comme garde du troupeau\n3️⃣ 3× plus de globules rouges pour l'altitude\n4️⃣ Porte 25% de son poids sans eau ni nourriture\n5️⃣ Ronronne quand il est content\n\nTu le savais ? Dis-le en commentaire 👇\nAbonne-toi pour un fait fou chaque jour !\n\n#Shorts #lama #mammifère #animaux #lesavaistu",
+   "status": "en_attente",
+   "video_id": "",
+   "publish_at": "2027-01-07T17:00:00Z"
   }
  ]
 }
